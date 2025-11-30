@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@headlessui/react": "^2.2.4",
+    "bootstrap": "^5.3.6",
+    "lucide-react": "^0.510.0",
+    "openai": "^5.1.0",
+    "react": "^19.1.0",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.1.0",
+    "react-image-gallery": "^1.4.0",
+    "react-markdown": "^10.1.0",
+    "react-modal": "^3.16.3"
+  }
+}

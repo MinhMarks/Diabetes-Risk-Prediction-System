@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Backend specific
+backend/venv/
+backend/__pycache__/
+backend/static/*.png
+backend/.env
+backend/.env.local
+
+# Frontend specific
+frontend/node_modules/
+frontend/build/
+frontend/.netlify/
+frontend/venv/
+frontend/.env
+frontend/.env.local
+
+# Root level
+node_modules/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# API Keys (IMPORTANT: Never commit these!)
+**/api_keys.py
+**/secrets.py
+
+# Model files (too large)
+*.pkl
+*.joblib
+*.h5
+*.pth
+*.pt
+
+# Data files (if large)
+*.csv
+*.xlsx
+*.xls
+
+# Cache
+.cache/
+*.cache
+
+# Temporary files
+*.tmp
+*.temp
+*~
